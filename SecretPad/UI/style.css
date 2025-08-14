@@ -1,0 +1,169 @@
+#content
+{
+    padding-left: 9%;
+    padding-right: 9%;
+}
+#contentlogin
+{
+    padding: 1%;
+    padding-top: 25px;
+    padding-bottom: 25px;
+    margin-left: 35%;
+    margin-right: 35%;
+    margin-top: 6%;
+    border: 2px solid lightgrey;
+    border-radius: 20px;
+}
+#marginnav
+{
+    margin-left: 125px;
+}
+.mid
+{
+    margin-top: 1%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+#display
+{
+    padding:5%;
+    margin-right: 40%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    border:hidden;
+    background-color: grey;
+    opacity: 25%;
+}
+p.desc
+{
+    opacity: 100%!important;
+    color: white;
+    margin:5%;
+}
+h3.judul
+{
+    text-align: center;
+    color: green;
+    margin-top: 3%;
+}
+h3.head
+{
+    text-align: center;
+    color: white;
+    margin-top: 2%;
+}
+#footer
+{
+    bottom: 0;
+    padding-top: 1%;
+    padding-bottom: 1%;
+    padding-left:9%;
+    padding-right:9%;
+    text-align: left;
+    width: 100%;
+    margin-top: 5%;
+    border-top: 1px solid grey;
+}
+#divider
+{
+    border-top: 6px dashed grey;
+    margin-top:5%;
+    margin-bottom: 5%;
+    width: 55%;
+}
+#table
+{
+    margin-top: 2%;
+    margin-left: 15.5%;
+    text-align: center;
+    width: 70%;
+}
+#table2
+{
+    margin-left: 3%;
+    text-align: center;
+    width: 95%;
+}
+a#more
+{
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 8%;
+    padding: 5px;
+    text-align: center;
+}
+a#more2
+{
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 1%;
+    margin-bottom: 2%;
+    text-align: center;
+}
+a#more3
+{
+    width: 100%;
+    border-radius: 25px;
+    text-align: center;
+}
+#menucontainer
+{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2%;
+    margin-left: 2.5%;
+    margin-right: 2.5%;
+}
+#textcontainer
+{
+    margin-left:9%;
+    margin-right: 9%;
+    margin-top: 1%;
+}
+#teks
+{
+    margin-top:2%;
+    margin-left:9%;
+    margin-right:9%;
+}
+#key
+{
+    display:flex;
+    margin-top: 1%;
+    margin-left: 9%;
+    margin-right: 9%;
+}
+#encdecbtn
+{
+    display:flex;
+    justify-content: space-around;
+    margin-left: 9%;
+    margin-right: 9%;
+}
+#stegdestegbtn
+{
+    display:flex;
+    margin-left: 9%;
+    margin-right: 9%;
+    justify-content: space-evenly;
+}
+#titlenav
+{
+    position: absolute;
+    margin-left: 0%;
+    width:15%;
+    height: auto;
+    background-color:dimgrey;opacity: 0.8;
+}
+#allcontent
+{
+    margin-left: 8%;
+}
+#titleforimg
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
